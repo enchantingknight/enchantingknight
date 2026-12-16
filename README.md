@@ -19,9 +19,17 @@
 <details> 
 <summary> 一 </summary>
   
-  <sub> c+h enc but w2i is advised as im usually offtab or zoned out </sub> \
-  <sub> don't copy me, ask if you wanna take inspo i don't bite </sub> \
-  <sub> i luv all my friends Ი𐑼 </sub>
+  <sub> w2i is advised as im usually offtab or zoned out </sub> \
+  <sub> don't copy me, ask if you wanna take inspo i don't bite </sub> 
+  
+  <details>
+    <summary> <sub> ! </sub> </summary>
+    
+  <sub> i luv all my friends Ი𐑼 </sub> \
+  <sub> & all mutuals in fllw list, if u wanna be my mutual just ask ! </sub>
+  
+  </details>
+  
   </details>
   
 
