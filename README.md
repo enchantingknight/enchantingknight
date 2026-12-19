@@ -20,7 +20,8 @@
 <summary> 一 </summary>
   
   <sub> w2i is advised as im usually offtab or zoned out </sub> \
-  <sub> don't copy me, ask if you wanna take inspo i don't bite </sub> 
+  <sub> don't copy me, ask if you wanna take inspo i don't bite </sub> \
+  <sub> fyi i have inconsistent style, if anything looks similar to u lmk we can sort it out </sub>
   
   <details>
     <summary> <sub> ! </sub> </summary>
