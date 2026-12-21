@@ -14,7 +14,7 @@
 
 <sub> i don't talk often </sub> \
 <sub> no dni </sub> \
-<sub> [ata](https://enchantment.atabook.org/)  &emsp;  &emsp; [prns](https://pronouns.cc/@enchantment) &emsp;  rmking sp </sub>
+<sub> [ata](https://enchantment.atabook.org/)  &emsp;  &emsp; [prns](https://pronouns.cc/@enchantment) </sub>
 
 <details> 
 <summary> 一 </summary>
