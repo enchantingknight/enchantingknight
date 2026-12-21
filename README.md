@@ -14,7 +14,7 @@
 
 <sub> i don't talk often </sub> \
 <sub> no dni </sub> \
-<sub> [ata](https://enchantment.atabook.org/)  &emsp;  &emsp; [straw](https://enchantingknight.straw.page/) </sub>
+<sub> [ata](https://enchantment.atabook.org/)  &emsp;  &emsp; rmking sp </sub>
 
 <details> 
 <summary> 一 </summary>
