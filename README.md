@@ -12,6 +12,7 @@
 
 &emsp;
 
+<sub> iwc at times plz </sub> \
 <sub> i don't talk often </sub> \
 <sub> no dni </sub> \
 <sub> [ata](https://enchantment.atabook.org/) </sub>
@@ -25,8 +26,7 @@
   <details>
     <summary> <sub> ! </sub> </summary>
     
-  <sub> i luv all my friends Ი𐑼 </sub> \
-  <sub> & all mutuals in fllw list, if u wanna be my mutual just ask ! </sub>
+  <sub> all mutuals in fllw list, if u wanna be my mutual just ask ! </sub>
   
   </details>
   
