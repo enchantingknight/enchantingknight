@@ -15,7 +15,7 @@
 <sub> iwc at times plz </sub> \
 <sub> i don't talk often </sub> \
 <sub> no dni </sub> \
-<sub> [ata](https://enchantment.atabook.org/) </sub>
+<sub> [ata](https://enchantment.atabook.org/) &emsp; [byi](https://pronouns.cc/@enchantment) </sub>
 
 <details> 
 <summary> 一 </summary>
